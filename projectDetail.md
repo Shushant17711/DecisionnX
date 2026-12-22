@@ -190,8 +190,8 @@ Fill this in with sourced figures before presenting. Don't use made-up numbers.
 A suggested 12-slide deck, with the section that has the material for each slide:
 
 1. **Title:** DecisionnX, an AI boardroom for your ideas (section 1)
-2. **Problem:** one AI answer is one perspective, and real expert reviews are slow and expensive (README "Why DecisionnX?")
-3. **Solution:** a panel of experts, then a boardroom verdict (section 1, README "How It Works")
+2. **Problem:** one AI answer is one perspective, and real expert reviews are slow and expensive 
+3. **Solution:** a panel of experts, then a boardroom verdict (section 1, and "How it works" in the README)
 4. **How it works:** the 5-step pipeline diagram (section 3)
 5. **Prototype:** screenshots in `images/` and the live demo (section 7)
 6. **Output:** score, verdict, SWOT, disagreements, action plans (section 3, step 4)
@@ -199,5 +199,5 @@ A suggested 12-slide deck, with the section that has the material for each slide
 8. **Target audience:** segments and beachhead (section 6)
 9. **Competition** (section 9)
 10. **Financials:** cost per evaluation and unit economics (section 8.1)
-11. **Business model and roadmap** (section 8.2, README "Roadmap")
+11. **Business model and roadmap** (section 8.2, and the roadmap in `docs/REFERENCE.md`)
 12. **Team and ask:** Shushant, Aditya and Lakshit
